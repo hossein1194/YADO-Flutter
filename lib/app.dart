@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
 import 'theme/app_theme.dart';
+import 'screens/home_screen.dart';
 
 class YadoApp extends StatelessWidget {
   const YadoApp({super.key});
@@ -10,11 +10,7 @@ class YadoApp extends StatelessWidget {
     return MaterialApp(
       title: 'YADO',
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      builder: (context, child) => Directionality(
-        textDirection: TextDirection.rtl,
-        child: child ?? const SizedBox.shrink(),
-      ),
+      theme: AppTheme.lightTheme,
       home: const HomeScreen(),
     );
   }
