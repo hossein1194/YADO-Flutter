@@ -10,12 +10,15 @@ class HomeScreen extends StatelessWidget {
         title: const Text('یادو'),
         centerTitle: true,
       ),
-      body: const Center(
-        child: Text(
-          'به یادو خوش آمدید',
-          style: TextStyle(
-            fontSize: 24,
-            fontWeight: FontWeight.bold,
+      body: const SafeArea(
+        child: Center(
+          child: Text(
+            'به یادو خوش آمدید',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+            ),
           ),
         ),
       ),
