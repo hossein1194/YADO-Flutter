@@ -35,6 +35,9 @@ jobs:
           rm -rf android
           flutter create --platforms=android --org com.yado --project-name yado .
 
+      - name: Remove generated default test
+        run: rm -f test/widget_test.dart
+
       - name: Check Flutter
         run: flutter doctor -v
 
